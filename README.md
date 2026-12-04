@@ -1,3 +1,4 @@
+<img width="1325" height="651" alt="Screenshot 2026-12-04 at 7 28 47 PM" src="https://github.com/user-attachments/assets/e8ad2e87-b798-439d-b4f2-2b8321d72917" />
 # ResearchFlow AI
 
 Multi-Agent Research & Automated Workflow Pipeline
