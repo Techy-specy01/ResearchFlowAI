@@ -120,8 +120,9 @@ SAVE RESULTS + EXECUTION HISTORY (SQLite)
 ## Installation
 
 ```bash
-# Clone / create the project folder
-cd researchflow-ai
+# Clone the repository
+git clone https://github.com/Techy-specy01/ResearchFlowAI.git
+cd ResearchFlowAI
 
 # Create virtual environment
 python -m venv .venv
