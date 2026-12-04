@@ -33,6 +33,9 @@ Business teams spend hours manually researching competitors, consolidating prici
 
 Demonstrate practical AI Engineering skills: LangGraph orchestration, shared typed state, human-in-the-loop automation, Pydantic validation, structured data extraction, and a functional full-stack interface — all without fabricating results or requiring paid integrations for the core workflow.
 
+
+<img width="1440" height="900" alt="Screenshot 2026-12-04 at 7 28 37 PM" src="https://github.com/user-attachments/assets/b3706fb3-008a-4aa4-ae6c-0675eed91e01" />
+
 ## Objectives
 
 - Accept a natural-language research objective.
@@ -67,6 +70,20 @@ graph TD
     EXEC -->|Draft only| U
     DB -->|Execution history| UI
 ```
+
+
+
+<img width="1330" height="273" alt="Screenshot 2026-12-04 at 7 29 40 PM" src="https://github.com/user-attachments/assets/d6dc51e2-8a94-401c-a975-4da412e3c019" />
+
+
+
+
+
+
+
+
+<img width="1318" height="775" alt="Screenshot 2026-12-04 at 7 30 06 PM" src="https://github.com/user-attachments/assets/70077dfa-5488-4df1-8fb2-e122ff7a8943" />
+
 
 ### Data flow
 
